@@ -1,5 +1,3 @@
-h2. Laskarit pidetään jälleen salissa BK107
-
 Tehtävät 1 ja 2 liittyvät luokkakaavioihin. Tehtävät 4 ja 6 liittyvät sekvenssikaavioihin, eli luennon 3 kalvoihin 34-54. Tehtävä 5 liittyy käsiteanalyysiin eli luennon 3 kalvoihin 10-33. 
 
 h2. 1
