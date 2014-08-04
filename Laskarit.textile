@@ -5,42 +5,42 @@ h2. laskari 1 ti 5.8.
 **HUOM: viikon 1 laskarit poikkeuksellisesti salissa BK107**
 
 * tehtävät:
-** "etukäteen tehtävät":https://github.com/mluukkai/OTM2013/wiki/viikon-1-kotiteht%C3%A4v%C3%A4t  
-** "paikanpäällä tehtävät":https://github.com/mluukkai/OTM2013/wiki/laskari-1
+** "etukäteen tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/viikon-1-kotiteht%C3%A4v%C3%A4t  
+** "paikanpäällä tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/laskari-1
 
-* "JUnit-ohje":https://github.com/mluukkai/OTM2013/wiki/Ohje-JUnit:in-k%C3%A4ytt%C3%B6%C3%B6n
-* "Debuggeriohje":https://github.com/mluukkai/OTM2013/wiki/Ohje-debuggerin-k%C3%A4ytt%C3%B6%C3%B6n
+* "JUnit-ohje":https://github.com/Vaakapallo/OTM2014k/wiki/Ohje-JUnit:in-k%C3%A4ytt%C3%B6%C3%B6n
+* "Debuggeriohje":https://github.com/Vaakapallo/OTM2014k/wiki/Ohje-debuggerin-k%C3%A4ytt%C3%B6%C3%B6n
 
 h2. laskari 2 pe 8.8.
 
 * tehtävät:
-** "etukäteen tehtävät":https://github.com/mluukkai/OTM2013/wiki/viikon-2-kotiteht%C3%A4v%C3%A4t  
-** "paikanpäällä tehtävät":https://github.com/mluukkai/OTM2013/wiki/viikon-2-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4
+** "etukäteen tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/viikon-2-kotiteht%C3%A4v%C3%A4t  
+** "paikanpäällä tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/viikon-2-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4
 
 h2. laskari 3 ke 13.8.
 
 * tehtävät:
-** "etukäteen tehtävät":https://github.com/mluukkai/OTM2013/wiki/Viikon-3-kotiteht%C3%A4v%C3%A4t 
-** "paikanpäällä tehtävät":https://github.com/mluukkai/OTM2013/wiki/viikon-3-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4
+** "etukäteen tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/Viikon-3-kotiteht%C3%A4v%C3%A4t 
+** "paikanpäällä tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/viikon-3-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4
 
 
 h2. laskari 4 ma 18.8.
 
 * tehtävät:
-** "etukäteen tehtävät":https://github.com/mluukkai/OTM2013/wiki/Viikon-4-kotiteht%C3%A4v%C3%A4t 
-** "paikanpäällä tehtävät":https://github.com/mluukkai/OTM2013/wiki/viikon-4-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4
+** "etukäteen tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/Viikon-4-kotiteht%C3%A4v%C3%A4t 
+** "paikanpäällä tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/viikon-4-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4
 
 h2. laskari 5 pe 22.8.
 
 * tehtävät:
-** "etukäteen tehtävät":https://github.com/mluukkai/OTM2013/wiki/Viikon-5-kotiteht%C3%A4v%C3%A4t 
-** "paikanpäällä tehtävät":https://github.com/mluukkai/OTM2013/wiki/viikon-5-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4
+** "etukäteen tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/Viikon-5-kotiteht%C3%A4v%C3%A4t 
+** "paikanpäällä tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/viikon-5-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4
 
-** "kotitehtävät 1-6":http://www.cs.helsinki.fi/u/mluukkai/otm2013/malli5.pdf, "7":https://github.com/mluukkai/OTM2013/wiki/viikon-5-teht%C3%A4v%C3%A4n-7-esimerkkiratkaisu
-** "paikanpäällä tehdyt":https://github.com/mluukkai/OTM2013/wiki/viikon-5-ohjelmointiteht%C3%A4vien-esimerkkiratkaisut
+** "kotitehtävät 1-6":http://www.cs.helsinki.fi/u/Vaakapallo/OTM2014k/malli5.pdf, "7":https://github.com/Vaakapallo/OTM2014k/wiki/viikon-5-teht%C3%A4v%C3%A4n-7-esimerkkiratkaisu
+** "paikanpäällä tehdyt":https://github.com/Vaakapallo/OTM2014k/wiki/viikon-5-ohjelmointiteht%C3%A4vien-esimerkkiratkaisut
 
 h2. laskari 6 ke 27.8.
 
 * tehtävät:
-** "etukäteen tehtävät":https://github.com/mluukkai/OTM2013/wiki/Viikon-6-kotiteht%C3%A4v%C3%A4t 
-** "paikanpäällä tehtävät":https://github.com/mluukkai/OTM2013/wiki/viikon-6-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4
+** "etukäteen tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/Viikon-6-kotiteht%C3%A4v%C3%A4t 
+** "paikanpäällä tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/viikon-6-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4
