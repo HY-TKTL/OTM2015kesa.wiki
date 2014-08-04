@@ -8,7 +8,7 @@ Allaolevat tehtävät tehdään paikanpäällä viikon 1 laskareissa. Tehtävien
 
 h2. 1 
 
-* tutustu "JUnit-ohjeeseen":https://github.com/mluukkai/OTM2013/wiki/Ohje-JUnit:in-k%C3%A4ytt%C3%B6%C3%B6n
+* tutustu "JUnit-ohjeeseen":https://github.com/Vaakapallo/OTM2014k/wiki/Ohje-JUnit:in-k%C3%A4ytt%C3%B6%C3%B6n
 * lukiessasi tee testit myös itse
 * lisää lopuksi lyyrakortille seuraavat testit:
 ** maukkaan lounaan syöminen ei vie saldoa negatiiviseksi, ota tähän mallia testistä syoEdullisestiEiVieSaldoaNegatiiviseksi
