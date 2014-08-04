@@ -6,8 +6,7 @@ h2. Tärkeät linkit
 
 h2. Ajankohtaista
 
-* kurssin irc-kanava ?
-
+#otm @ IRCnet
 
 h2. Luennot
 
