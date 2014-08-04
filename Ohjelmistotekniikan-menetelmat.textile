@@ -12,7 +12,7 @@ h2. Luennot
 
 Luennot pidetään maanantaina, keskiviikkona tai perjantaina klo 16-19 salissa CK123 tai B123.
 
-| pvm | aihe | monisten sivut |
+| pvm | aihe | monisteen sivut |
 | 4.8.  |  Johdanto ohjelmistotuotantoon, Käyttötapausmalli, Yksikkötestaus, JUnit-testauskehys| 1-20|
 | 6.8.   |  	Luokka- ja oliokaavio (luokka, olio, yhteys, kooste, kompositio)|  	21-34 |
 | 11.8.  | 	Luokkamallin muodostaminen, Sekvenssi- ja kommunikaatiokaaviot | 36-42, 51-64 |
