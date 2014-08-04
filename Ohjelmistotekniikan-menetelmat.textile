@@ -1,8 +1,8 @@
 h2. Tärkeät linkit
 
-* luentokalvot: "luento1":https://github.com/mluukkai/OTM2013/blob/master/luennot/luento1.pdf?raw=true "luento2":https://github.com/mluukkai/OTM2013/blob/master/luennot/luento2.pdf?raw=true "luento3":https://github.com/mluukkai/OTM2013/blob/master/luennot/luento3.pdf?raw=true "luento4":https://github.com/mluukkai/OTM2013/blob/master/luennot/luento4.pdf?raw=true "luento5":https://github.com/mluukkai/OTM2013/blob/master/luennot/luento5.pdf?raw=true "luento6":https://github.com/mluukkai/OTM2013/blob/master/luennot/luento6.pdf?raw=true
+* luentokalvot: "luento1":https://github.com/mluukkai/OTM2014k/blob/master/luennot/luento1.pdf?raw=true "luento2":https://github.com/mluukkai/OTM2014k/blob/master/luennot/luento2.pdf?raw=true "luento3":https://github.com/mluukkai/OTM2014k/blob/master/luennot/luento3.pdf?raw=true "luento4":https://github.com/mluukkai/OTM2014k/blob/master/luennot/luento4.pdf?raw=true "luento5":https://github.com/mluukkai/OTM2014k/blob/master/luennot/luento5.pdf?raw=true "luento6":https://github.com/mluukkai/OTM2014k/blob/master/luennot/luento6.pdf?raw=true
 * "luentomoniste":http://www.cs.helsinki.fi/u/mluukkai/otm2012/otm.pdf (ei kata koko kurssia)
-* "laskarit":https://github.com/mluukkai/OTM2013/wiki/Laskarit 
+* "laskarit":https://github.com/mluukkai/OTM2014k/wiki/Laskarit 
 
 h2. Ajankohtaista
 
