@@ -6,7 +6,7 @@ h2. Tärkeät linkit
 
 h2. Ajankohtaista
 
-#otm @ IRCnet
+* #otm @ IRCnet
 
 h2. Luennot
 
