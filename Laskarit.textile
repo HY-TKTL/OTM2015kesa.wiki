@@ -1,0 +1,65 @@
+Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja mallivastaukset
+
+h2. viikko 1
+
+**HUOM: viikon 1 laskarit poikkeuksellisesti salissa BK107**
+
+* tehtävät:
+** "etukäteen tehtävät":https://github.com/mluukkai/OTM2013/wiki/viikon-1-kotiteht%C3%A4v%C3%A4t  
+** "paikanpäällä tehtävät":https://github.com/mluukkai/OTM2013/wiki/laskari-1
+
+* "JUnit-ohje":https://github.com/mluukkai/OTM2013/wiki/Ohje-JUnit:in-k%C3%A4ytt%C3%B6%C3%B6n
+* "Debuggeriohje":https://github.com/mluukkai/OTM2013/wiki/Ohje-debuggerin-k%C3%A4ytt%C3%B6%C3%B6n
+
+* "mallivastaukset":https://github.com/mluukkai/OTM2013/wiki/viikon-1-mallivastaukset
+
+h2. viikko 2
+
+* tehtävät:
+** "etukäteen tehtävät":https://github.com/mluukkai/OTM2013/wiki/viikon-2-kotiteht%C3%A4v%C3%A4t  
+** "paikanpäällä tehtävät":https://github.com/mluukkai/OTM2013/wiki/viikon-2-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4
+
+* esimerkkivastauksia:
+** "etukäteen tehdyt tehtävät 1 ja 2":https://github.com/mluukkai/OTM2013/wiki/esimerkkivastaus-viikko-2-teht%C3%A4v%C3%A4t-1-ja-2
+** "etukäteen tehdyt tehtävät 3-6":http://www.cs.helsinki.fi/u/mluukkai/otm2013/malli2.pdf
+** "paikanpäällätehty tehtävä":http://www.cs.helsinki.fi/u/mluukkai/otm2013/biershop.pdf
+
+h2. viikko 3
+
+* tehtävät:
+** "etukäteen tehtävät":https://github.com/mluukkai/OTM2013/wiki/Viikon-3-kotiteht%C3%A4v%C3%A4t 
+** "paikanpäällä tehtävät":https://github.com/mluukkai/OTM2013/wiki/viikon-3-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4
+
+* esimerkkivastauksia:
+** "etukäteen tehdyt tehtävät":http://www.cs.helsinki.fi/u/mluukkai/otm2013/malli3.pdf
+** "paikanpäällätehty tehtävä":http://www.cs.helsinki.fi/u/mluukkai/otm2013/biershop-luokka.pdf
+
+
+h2. viikko 4
+
+* tehtävät:
+** "etukäteen tehtävät":https://github.com/mluukkai/OTM2013/wiki/Viikon-4-kotiteht%C3%A4v%C3%A4t 
+** "paikanpäällä tehtävät":https://github.com/mluukkai/OTM2013/wiki/viikon-4-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4
+
+* esimerkkivastauksia:
+** "etukäteen tehdyt tehtävät":http://www.cs.helsinki.fi/u/mluukkai/otm2013/malli4.pdf
+** "Unicafen testit":https://github.com/mluukkai/OTM2013/wiki/viikon-4-testit
+
+h2. viikko 5
+
+* tehtävät:
+** "etukäteen tehtävät":https://github.com/mluukkai/OTM2013/wiki/Viikon-5-kotiteht%C3%A4v%C3%A4t 
+** "paikanpäällä tehtävät":https://github.com/mluukkai/OTM2013/wiki/viikon-5-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4
+
+** "kotitehtävät 1-6":http://www.cs.helsinki.fi/u/mluukkai/otm2013/malli5.pdf, "7":https://github.com/mluukkai/OTM2013/wiki/viikon-5-teht%C3%A4v%C3%A4n-7-esimerkkiratkaisu
+** "paikanpäällä tehdyt":https://github.com/mluukkai/OTM2013/wiki/viikon-5-ohjelmointiteht%C3%A4vien-esimerkkiratkaisut
+
+h2. viikko 6
+
+* tehtävät:
+** "etukäteen tehtävät":https://github.com/mluukkai/OTM2013/wiki/Viikon-6-kotiteht%C3%A4v%C3%A4t 
+** "paikanpäällä tehtävät":https://github.com/mluukkai/OTM2013/wiki/viikon-6-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4
+
+* esimerkkivastauksia:
+** "etukäteen tehdyt tehtävät":http://www.cs.helsinki.fi/u/mluukkai/otm2013/malli6.pdf
+** "paikanpäällä tehty":https://github.com/mluukkai/OTM2013/wiki/monopolin-oliosuunnittelu
