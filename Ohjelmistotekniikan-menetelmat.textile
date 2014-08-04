@@ -42,7 +42,7 @@ Laskarit aloitetaan jo ensimmäisellä viikolla. Jokaisella viikolla on noin 3-6
 | ke 27.8. 13-16 | B221| Leo Leppänen |
 | ke 27.8. 16-19 | B221| Lassi Vapaakallio |
 
-tehtävät, niihin liittyvä lisämateriaali ja mallivastaukset "täällä":https://github.com/mluukkai/OTM2014k/wiki/Laskarit
+tehtävät, niihin liittyvä lisämateriaali ja mallivastaukset "täällä":https://github.com/Vaakapallo/OTM2014k/wiki/Laskarit
 
 h2. Arvosteluperusteet
 
