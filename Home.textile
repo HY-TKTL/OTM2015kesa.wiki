@@ -1,1 +1,1 @@
-"https://github.com/mluukkai/OTM2014k/wiki/Ohjelmistotekniikan-menetelmat":https://github.com/mluukkai/OTM2014k/wiki/Ohjelmistotekniikan-menetelmat
+"https://github.com/Vaakapallo/OTM2014k/wiki/Ohjelmistotekniikan-menetelmat":https://github.com/Vaakapallo/OTM2014k/wiki/Ohjelmistotekniikan-menetelmat
