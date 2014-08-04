@@ -8,6 +8,12 @@ h2. Ajankohtaista
 
 * #otm @ IRCnet
 
+h2. Ohjaajat
+* Lassi Vapaakallio
+* Leo Leppänen
+
+Sähköpostit: etunimi.sukunimi@helsinki.fi
+
 h2. Luennot
 
 Luennot pidetään maanantaina, keskiviikkona tai perjantaina klo 16-19 salissa CK123 tai B123.
