@@ -6,7 +6,7 @@ h2. Tärkeät linkit
 
 h2. Ajankohtaista
 
-* kurssin irc-kanava #otm2013
+* kurssin irc-kanava ?
 
 
 h2. Luennot
