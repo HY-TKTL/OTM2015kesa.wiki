@@ -1,10 +1,6 @@
- Tarkoitus on että osallistut johonkin viikon laskaritilaisuuksista ke 9.30-12, ke 14-17, to 9.30-12, to 14-17 tai pe 9.30-12
-
-**HUOM: viikon 1 laskarit pidetään poikkeuksellisesti salissa BK107**
-
 Ennen laskareita tee "etukäteen tehtävät tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/Viikon-1-kotiteht%C3%A4v%C3%A4t
 
-Allaolevat tehtävät tehdään paikanpäällä viikon 1 laskareissa. Tehtävien tekemisestä saa yhden kurssipisteen. Muista, että laskarit eivät ole paja, paikalle tulee saapua laskareiden aloitusaikana. 
+Allaolevat tehtävät tehdään paikanpäällä 1. laskareissa. Tehtävien tekemisestä saa yhden kurssipisteen. Muista, että laskarit eivät ole paja, paikalle tulee saapua laskareiden aloitusaikana. 
 
 h2. 1 
 
