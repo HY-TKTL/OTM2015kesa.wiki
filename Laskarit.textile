@@ -18,7 +18,7 @@ h2. laskari 2 pe 8.8.
 ** "paikanpäällä tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/viikon-2-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4
 
 * mallivastaukset:
-** "etukäteen tehtävät & paikanpäällä tehtävät"https://github.com/Vaakapallo/OTM2014k/wiki/Viikon-2-mallivastaukset
+** "etukäteen tehtävät & paikanpäällä tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/Viikon-2-mallivastaukset
 
 h2. laskari 3 ke 13.8.
 
