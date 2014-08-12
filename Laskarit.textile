@@ -36,8 +36,6 @@ h2. laskari 5 pe 22.8.
 ** "etukäteen tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/Viikon-5-kotiteht%C3%A4v%C3%A4t 
 ** "paikanpäällä tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/viikon-5-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4
 
-** "kotitehtävät 1-6":http://www.cs.helsinki.fi/u/Vaakapallo/OTM2014k/malli5.pdf, "7":https://github.com/Vaakapallo/OTM2014k/wiki/viikon-5-teht%C3%A4v%C3%A4n-7-esimerkkiratkaisu
-** "paikanpäällä tehdyt":https://github.com/Vaakapallo/OTM2014k/wiki/viikon-5-ohjelmointiteht%C3%A4vien-esimerkkiratkaisut
 
 h2. laskari 6 ke 27.8.
 
