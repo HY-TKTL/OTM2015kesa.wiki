@@ -26,6 +26,9 @@ h2. laskari 3 ke 13.8.
 ** "etukäteen tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/Viikon-3-kotiteht%C3%A4v%C3%A4t 
 ** "paikanpäällä tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/viikon-3-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4
 
+* mallivastaukset:
+** "etukäteen tehtävät":http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/malli3.pdf
+** "paikanpäällä tehtävät":http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/biershop-luokka.pdf
 
 h2. laskari 4 ma 18.8.
 
