@@ -1,5 +1,3 @@
-*HUOM* Itsenäisyyspäivän takia perjantain laskarit peruuntuvat. Perjantain ryhmäläisten on siis mentävä keskiviikon tai torstain ryhmiin.
-
 h2. 1
 
 Asiakaspalaverin aikana järjestelmää tilaava asiakas kertoi seuraavaa:
