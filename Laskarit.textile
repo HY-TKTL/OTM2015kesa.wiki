@@ -36,6 +36,9 @@ h2. laskari 4 ma 18.8.
 ** "etukäteen tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/Viikon-4-kotiteht%C3%A4v%C3%A4t 
 ** "paikanpäällä tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/viikon-4-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4
 
+* mallivastaukset:
+** "etukäteen tehtävät":http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/malli4.pdf
+
 h2. laskari 5 pe 22.8.
 
 * tehtävät:
