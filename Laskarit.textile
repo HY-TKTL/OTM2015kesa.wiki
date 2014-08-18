@@ -38,6 +38,7 @@ h2. laskari 4 ma 18.8.
 
 * mallivastaukset:
 ** "etukäteen tehtävät":http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/malli4.pdf
+** "paikanpäällä tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/Vko4-paikanp%C3%A4%C3%A4ll%C3%A4-teht%C3%A4vien-teht%C3%A4vien-mallivastaukset
 
 h2. laskari 5 pe 22.8.
 
