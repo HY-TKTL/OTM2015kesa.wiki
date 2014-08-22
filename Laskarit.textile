@@ -45,7 +45,7 @@ h2. laskari 5 pe 22.8.
 * tehtävät:
 ** "etukäteen tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/Viikon-5-kotiteht%C3%A4v%C3%A4t 
 ** "paikanpäällä tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/viikon-5-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4
-*mallivastaukset:
+* mallivastaukset:
 ** "etukäteen tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/Viikon-5-kotiteht%C3%A4vien-mallivastaukset
 ** "paikanpäällä tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/Viikon-5-paikanp%C3%A4%C3%A4ll%C3%A4-teht%C3%A4vien-teht%C3%A4vien-mallivastaukset
 
