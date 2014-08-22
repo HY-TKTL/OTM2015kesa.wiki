@@ -6,7 +6,7 @@
 
 ![Kuva](http://www.cs.helsinki.fi/u/mluukkai/otm2012/map.png)
 
-[HashMap](http://docs.oracle.com/javase/8/docs/api/java/util/HashMap.html), [TreeMap](http://docs.oracle.com/javase/8/docs/api/java/util/TreeMap.html) ja [EnumMap](http://docs.oracle.com/javase/8/docs/api/java/util/EnumMap.html) toteuttavat siis rajapinnan Map koska abstrakti yliluokka AbstractMap toteuttaa sen. Luokat toteuttavat myös kuvaan merkitsemättömät rajapinnat Serializable ja Cloneable. 
+[HashMap](http://docs.oracle.com/javase/8/docs/api/java/util/HashMap.html), [TreeMap](http://docs.oracle.com/javase/8/docs/api/java/util/TreeMap.html) ja [EnumMap](http://docs.oracle.com/javase/8/docs/api/java/util/EnumMap.html) toteuttavat siis rajapinnan [Map](http://docs.oracle.com/javase/8/docs/api/java/util/Map.html) koska abstrakti yliluokka [AbstractMap](http://docs.oracle.com/javase/8/docs/api/java/util/AbstractMap.html) toteuttaa sen. Luokat toteuttavat myös kuvaan merkitsemättömät rajapinnat [Serializable](http://docs.oracle.com/javase/8/docs/api/java/io/Serializable.html) ja [Cloneable](http://docs.oracle.com/javase/8/docs/api/java/lang/Cloneable.html). 
 
 Rajapinta Map määrittelee "mappien" toiminnallisuuden, eli kaikki tallettavat avain-arvo-pareja, ja mahdollistavat mm. avainten sekä arvojen läpikäynnin.
 
