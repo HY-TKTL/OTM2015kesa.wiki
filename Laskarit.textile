@@ -57,3 +57,4 @@ h2. laskari 6 ke 27.8.
 ** "paikanpäällä tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/viikon-6-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4
 * mallivastaukset:
 ** "etukäteen tehtävät":http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/malli6.pdf
+** "paikanpäällä tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/Viikon-6-paikanp%C3%A4%C3%A4ll%C3%A4-teht%C3%A4v%C3%A4n-teht%C3%A4v%C3%A4n-mallivastaus
