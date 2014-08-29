@@ -6,6 +6,7 @@ h2. Tärkeät linkit
 
 h2. Ajankohtaista
 
+* Ensimmäinen tenttimahdollisuus 1.9. Mukana saa olla yksi *käsinkirjoitettu* A4-lunttilappu
 * *Kertausluento 25.8. Salissa B123!*
 * Keskiviikon laskarit toisen kerroksen B221 salissa!
 * Maanantain 11.8. luento poikkeuksellisesti salissa B123
