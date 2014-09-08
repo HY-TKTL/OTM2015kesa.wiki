@@ -48,5 +48,5 @@ Puuttuvista kohdista -0.25p per kohta. Epäloogisuuksista vakavuuden mukaan -0.2
 * -2 Ei osallistumisrajoitteita
 
 ### Mallivastaus
-![Kuva](http://www.cs.helsinki.fi/u/ljleppan/otm2014kesa/t3c.jpg)
+![Kuva](http://www.cs.helsinki.fi/u/ljleppan/otm2014kesa/T3c.jpg)
 Moni yhteys olisi ollut OK myös kompositiolla.
