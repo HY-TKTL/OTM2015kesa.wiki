@@ -37,6 +37,7 @@ Puuttuvista kohdista -0.25p per kohta. Epäloogisuuksista vakavuuden mukaan -0.2
 
 ## 3c
 ### Arvosteluperuste
+Oletusarvoisesti täydet pisteet. Pisteitä rokotettiin seuraavista:
 
 * -½ Puuttuva luokka
 * -½ Puuttuva yhteys
@@ -47,6 +48,7 @@ Puuttuvista kohdista -0.25p per kohta. Epäloogisuuksista vakavuuden mukaan -0.2
 * -½-1 Kaavioon kuulumattomia asioita kuvattuna
 * -2 Ei osallistumisrajoitteita
 
+Kuitenkin siten että esim. kaksi hyvin pientä virhettä = -0.5p eikä -1p.
 ### Mallivastaus
 ![Kuva](http://www.cs.helsinki.fi/u/ljleppan/otm2014kesa/T3c.jpg)
 Moni yhteys olisi ollut OK myös kompositiolla.
