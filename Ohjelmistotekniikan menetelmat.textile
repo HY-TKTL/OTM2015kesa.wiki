@@ -5,6 +5,7 @@ h2. Tärkeät linkit
 * "laskarit":https://github.com/Vaakapallo/OTM2014k/wiki/Laskarit
 
 h2. Ajankohtaista
+* *Myös uusinnoissa saa olla mukana yksi *käsinkirjoitettu* A4-lunttilappu!*
 * "Alustavat tulokset":http://www.cs.helsinki.fi/u/ljleppan/otm2014kesa/tulokset.pdf
 * Ensimmäinen "tentti":https://github.com/Vaakapallo/OTM2014k/wiki/Tentti ja sen "mallivastaukset":https://github.com/Vaakapallo/OTM2014k/wiki/Tentin-mallivastaukset-ja-arvosteluperusteet
 * Ensimmäinen tenttimahdollisuus 1.9. Mukana saa olla yksi *käsinkirjoitettu* A4-lunttilappu
