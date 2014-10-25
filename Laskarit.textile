@@ -17,18 +17,11 @@ h2. laskari 2 pe 8.8.
 ** "etukäteen tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/viikon-2-kotiteht%C3%A4v%C3%A4t  
 ** "paikanpäällä tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/viikon-2-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4
 
-* mallivastaukset:
-** "etukäteen tehtävät & paikanpäällä tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/Viikon-2-mallivastaukset
-
 h2. laskari 3 ke 13.8.
 
 * tehtävät:
 ** "etukäteen tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/Viikon-3-kotiteht%C3%A4v%C3%A4t 
 ** "paikanpäällä tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/viikon-3-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4
-
-* mallivastaukset:
-** "etukäteen tehtävät":http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/malli3.pdf
-** "paikanpäällä tehtävät":http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/biershop-luokka.pdf
 
 h2. laskari 4 ma 18.8.
 
@@ -36,25 +29,14 @@ h2. laskari 4 ma 18.8.
 ** "etukäteen tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/Viikon-4-kotiteht%C3%A4v%C3%A4t 
 ** "paikanpäällä tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/viikon-4-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4
 
-* mallivastaukset:
-** "etukäteen tehtävät":http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/malli4.pdf
-** "paikanpäällä tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/Vko4-paikanp%C3%A4%C3%A4ll%C3%A4-teht%C3%A4vien-teht%C3%A4vien-mallivastaukset
-
 h2. laskari 5 pe 22.8.
 
 * tehtävät:
 ** "etukäteen tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/Viikon-5-kotiteht%C3%A4v%C3%A4t 
 ** "paikanpäällä tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/viikon-5-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4
-* mallivastaukset:
-** "etukäteen tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/Viikon-5-kotiteht%C3%A4vien-mallivastaukset
-** "paikanpäällä tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/Viikon-5-paikanp%C3%A4%C3%A4ll%C3%A4-teht%C3%A4vien-teht%C3%A4vien-mallivastaukset
-
 
 h2. laskari 6 ke 27.8.
 
 * tehtävät:
 ** "etukäteen tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/Viikon-6-kotiteht%C3%A4v%C3%A4t 
 ** "paikanpäällä tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/viikon-6-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4
-* mallivastaukset:
-** "etukäteen tehtävät":http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/malli6.pdf
-** "paikanpäällä tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/Viikon-6-paikanp%C3%A4%C3%A4ll%C3%A4-teht%C3%A4v%C3%A4n-teht%C3%A4v%C3%A4n-mallivastaus
