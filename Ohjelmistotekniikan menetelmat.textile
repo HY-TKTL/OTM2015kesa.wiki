@@ -1,3 +1,7 @@
+h2. Uusijoille
+
+*Kurssin seuraava iteraatio on jo käynnistynyt ja sen myötä mallivastaukset poistettu kurssisivulta. Mikäli haluat viimeiseen uusintatenttiin lukemista varten vilkaista vielä mallivastauksia, ota yhteyttä Leoon sähköpostitse.*
+
 h2. Tärkeät linkit
 
 * luentokalvot: "yleiset asiat":https://github.com/Vaakapallo/OTM2014k/blob/master/luennot/yleiset.pdf?raw=true "luento1":https://github.com/Vaakapallo/OTM2014k/blob/master/luennot/luento1.pdf?raw=true "luento2":https://github.com/Vaakapallo/OTM2014k/blob/master/luennot/luento2.pdf?raw=true "luento3":https://github.com/Vaakapallo/OTM2014k/blob/master/luennot/luento3.pdf?raw=true "luento4":https://github.com/Vaakapallo/OTM2014k/blob/master/luennot/luento4.pdf?raw=true "luento5":https://github.com/Vaakapallo/OTM2014k/blob/master/luennot/luento5.pdf?raw=true "luento6":https://github.com/Vaakapallo/OTM2014k/blob/master/luennot/luento6.pdf?raw=true
