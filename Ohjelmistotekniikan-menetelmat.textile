@@ -32,21 +32,7 @@ h2. Laskarit
 
 Kurssin laskarit ovat sekoitus "traditionaalista" laskaria ja pajaa. Periaatteena on kuitenkin se, että osallistutaan yhteen laskaritilaisuuteen joka viikko ja ollaan paikalla laskaritilaisuuden alusta loppuun.
 
-Laskarit aloitetaan jo ensimmäisellä viikolla. Jokaisella viikolla on noin 3-6 etukäteen tehtävää tehtävää sekä joitain paikanpäällä tehtäviä tehtäviä. Ryhmät:
-
-| aika | sali | ohjaaja |
-| ti 4.8. 16-19 | BK107| Leo Leppänen |
-| ti 4.8. 16-19 | BK107| Lassi Vapaakallio |
-| pe 8.8. 13-16 | BK107| Leo Leppänen |
-| pe 8.8. 16-19 | BK107| Lassi Vapaakallio |
-| ke 13.8. 13-16 | B221| Leo Leppänen |
-| ke 13.8. 16-19 | B221| Lassi Vapaakallio |
-| ma 18.8. 13-16 | B221| Leo Leppänen |
-| ma 18.8. 16-19 | B221| Lassi Vapaakallio |
-| pe 22.8. 13-16 | B221| Leo Leppänen |
-| pe 22.8. 16-19 | B221| Lassi Vapaakallio |
-| ke 27.8. 13-16 | B221| Leo Leppänen |
-| ke 27.8. 16-19 | B221| Lassi Vapaakallio |
+Laskarit aloitetaan jo ensimmäisellä viikolla. Jokaisella viikolla on noin 3-6 etukäteen tehtävää tehtävää sekä joitain paikanpäällä tehtäviä tehtäviä. Laskariajat ilmestyvät tähän myöhemmin.
 
 tehtävät, niihin liittyvä lisämateriaali ja mallivastaukset "täällä":https://github.com/HY-TKTL/OTM2015kesa/wiki/Laskarit
 
