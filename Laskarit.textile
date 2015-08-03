@@ -1,6 +1,6 @@
 Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja mallivastaukset
 
-h2. laskari 1 ti 5.8.
+h2. laskari 1 ti 4.8.
 
 **HUOM: viikon 1 laskarit poikkeuksellisesti salissa BK107**
 
@@ -11,31 +11,31 @@ h2. laskari 1 ti 5.8.
 * "JUnit-ohje":https://github.com/Vaakapallo/OTM2014k/wiki/Ohje-JUnit:in-k%C3%A4ytt%C3%B6%C3%B6n
 * "Debuggeriohje":https://github.com/Vaakapallo/OTM2014k/wiki/Ohje-debuggerin-k%C3%A4ytt%C3%B6%C3%B6n
 
-h2. laskari 2 pe 8.8.
+h2. laskari 2 to 6.8.
 
 * tehtävät:
 ** "etukäteen tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/viikon-2-kotiteht%C3%A4v%C3%A4t  
 ** "paikanpäällä tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/viikon-2-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4
 
-h2. laskari 3 ke 13.8.
+h2. laskari 3 ke 12.8.
 
 * tehtävät:
 ** "etukäteen tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/Viikon-3-kotiteht%C3%A4v%C3%A4t 
 ** "paikanpäällä tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/viikon-3-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4
 
-h2. laskari 4 ma 18.8.
+h2. laskari 4 ma 17.8.
 
 * tehtävät:
 ** "etukäteen tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/Viikon-4-kotiteht%C3%A4v%C3%A4t 
 ** "paikanpäällä tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/viikon-4-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4
 
-h2. laskari 5 pe 22.8.
+h2. laskari 5 pe 20.8.
 
 * tehtävät:
 ** "etukäteen tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/Viikon-5-kotiteht%C3%A4v%C3%A4t 
 ** "paikanpäällä tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/viikon-5-laskareissa-teht%C3%A4v%C3%A4-teht%C3%A4v%C3%A4
 
-h2. laskari 6 ke 27.8.
+h2. laskari 6 to 27.8.
 
 * tehtävät:
 ** "etukäteen tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/Viikon-6-kotiteht%C3%A4v%C3%A4t 
