@@ -1,9 +1,9 @@
 h2. Tärkeät linkit
 
 * Käytössä on Matti Luukkaisen syksyn 2013- kurssin materiaali. Viittaukset päivämääriin eivät pidä paikkaansa.
-* luentokalvot: "yleiset asiat":https://github.com/HY-TKTL/OTM2015kesa/blob/master/luennot/yleiset.pdf?raw=true "luento1":https://github.com/HY-TKTL/OTM2015kesa/blob/master/luennot/luento1.pdf?raw=true "luento2":https://github.com/HY-TKTL/OTM2015kesa/blob/master/luennot/luento2.pdf?raw=true "luento3":https://github.com/HY-TKTL/OTM2015kesa/blob/master/luennot/luento3.pdf?raw=true "luento4":https://github.com/HY-TKTL/OTM2015kesa/blob/master/luennot/luento4.pdf?raw=true "luento5":https://github.com/HY-TKTL/OTM2015kesa/blob/master/luennot/luento5.pdf?raw=true "luento6":https://github.com/HY-TKTL/OTM2015kesa/blob/master/luennot/luento6.pdf?raw=true
-* "luentomoniste":http://www.cs.helsinki.fi/u/mluukkai/otm2012/otm.pdf (ei kata koko kurssia)
-* "laskarit":https://github.com/HY-TKTL/OTM2015kesa/wiki/Laskarit
+* Luentokalvot: "yleiset asiat":https://github.com/HY-TKTL/OTM2015kesa/blob/master/luennot/yleiset.pdf?raw=true "luento1":https://github.com/HY-TKTL/OTM2015kesa/blob/master/luennot/luento1.pdf?raw=true "luento2":https://github.com/HY-TKTL/OTM2015kesa/blob/master/luennot/luento2.pdf?raw=true "luento3":https://github.com/HY-TKTL/OTM2015kesa/blob/master/luennot/luento3.pdf?raw=true "luento4":https://github.com/HY-TKTL/OTM2015kesa/blob/master/luennot/luento4.pdf?raw=true "luento5":https://github.com/HY-TKTL/OTM2015kesa/blob/master/luennot/luento5.pdf?raw=true "luento6":https://github.com/HY-TKTL/OTM2015kesa/blob/master/luennot/luento6.pdf?raw=true
+* "Luentomoniste":http://www.cs.helsinki.fi/u/mluukkai/otm2012/otm.pdf (ei kata koko kurssia)
+* "Laskarit":https://github.com/HY-TKTL/OTM2015kesa/wiki/Laskarit
 
 h2. Ajankohtaista
 * Tiistain 4.8. laskarien ryhmät poikkeuksellisesti MOLEMMAT klo 16-19
@@ -34,7 +34,7 @@ Kurssin laskarit ovat sekoitus "traditionaalista" laskaria ja pajaa. Periaatteen
 
 Laskarit aloitetaan jo ensimmäisellä viikolla. Jokaisella viikolla on noin 3-6 etukäteen tehtävää tehtävää sekä joitain paikanpäällä tehtäviä tehtäviä. Laskariajat ilmestyvät tähän myöhemmin.
 
-tehtävät, niihin liittyvä lisämateriaali ja mallivastaukset "täällä":https://github.com/HY-TKTL/OTM2015kesa/wiki/Laskarit
+Tehtävät, niihin liittyvä lisämateriaali ja mallivastaukset "täällä":https://github.com/HY-TKTL/OTM2015kesa/wiki/Laskarit
 
 h2. Arvosteluperusteet
 
