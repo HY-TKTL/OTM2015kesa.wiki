@@ -8,7 +8,7 @@ h2. laskari 1 ti 4.8.
 ** "etukäteen tehtävät":https://github.com/HY-TKTL/OTM2015kesa/wiki/Viikon-1-kotitehtävät  
 ** "paikanpäällä tehtävät":https://github.com/HY-TKTL/OTM2015kesa/wiki/laskari-1
 
-* "JUnit-ohje":https://github.com/HY-TKTL/OTM2015kesa/wiki/Ohje-JUnit:in-käyttöön
+* "JUnit-ohje":https://github.com/HY-TKTL/OTM2015kesa/wiki/Ohje-JUnit:in-käyttöön
 * "Debuggeriohje":https://github.com/HY-TKTL/OTM2015kesa/wiki/Ohje-debuggerin-käyttöön
 
 h2. laskari 2 to 6.8.
