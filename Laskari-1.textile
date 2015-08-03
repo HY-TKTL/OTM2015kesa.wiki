@@ -1,10 +1,10 @@
-Ennen laskareita tee "etukäteen tehtävät tehtävät":https://github.com/Vaakapallo/OTM2014k/wiki/Viikon-1-kotiteht%C3%A4v%C3%A4t
+Ennen laskareita tee "etukäteen tehtävät tehtävät":https://github.com/HY-TKTL/OTM2015kesa/wiki/Viikon-1-kotitehtävät
 
 Allaolevat tehtävät tehdään paikanpäällä 1. laskareissa. Tehtävien tekemisestä saa yhden kurssipisteen. Muista, että laskarit eivät ole paja, paikalle tulee saapua laskareiden aloitusaikana. 
 
 h2. 1 
 
-* tutustu "JUnit-ohjeeseen":https://github.com/Vaakapallo/OTM2014k/wiki/Ohje-JUnit:in-k%C3%A4ytt%C3%B6%C3%B6n
+* tutustu "JUnit-ohjeeseen":https://github.com/HY-TKTL/OTM2015kesa/wiki/Ohje-JUnit:in-käyttöön
 * lukiessasi tee testit myös itse
 * lisää lopuksi lyyrakortille seuraavat testit:
 ** maukkaan lounaan syöminen ei vie saldoa negatiiviseksi, ota tähän mallia testistä syoEdullisestiEiVieSaldoaNegatiiviseksi
@@ -79,7 +79,7 @@ Tee laskurille seuraavat testit:
 
 h2. 3
 
-* tutustu "debuggeriohjeeseen":https://github.com/mluukkai/OTM2013/wiki/Ohje-debuggerin-k%C3%A4ytt%C3%B6%C3%B6n
+* tutustu "debuggeriohjeeseen":https://github.com/HY-TKTL/OTM2015kesa/wiki/Ohje-debuggerin-käyttöön
 * lukiessasi ohjetta, kokeile kaikkia esimerkkejä koneellasi
 
 h2. 4
