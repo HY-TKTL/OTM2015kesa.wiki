@@ -26,17 +26,17 @@ h2. laskari 3 ke 12.8.
 h2. laskari 4 ma 17.8.
 
 * tehtävät:
-** "etukäteen tehtävät":https://github.com/HY-TKTL/OTM2015kesa/wiki/Viikon-4-kotitehtävät
-** "paikanpäällä tehtävät":https://github.com/HY-TKTL/OTM2015kesa/wiki/Viikon-4-laskareissa-tehtävä-tehtävä
+** "etukäteen tehtävät":https://github.com/HY-TKTL/OTM2015kesa/wiki/viikon-4-kotitehtävät
+** "paikanpäällä tehtävät":https://github.com/HY-TKTL/OTM2015kesa/wiki/Viikon-4-laskareissa-tehtävä-tehtävä
 
 h2. laskari 5 pe 20.8.
 
 * tehtävät:
-** "etukäteen tehtävät":https://github.com/HY-TKTL/OTM2015kesa/wiki/Viikon-5-kotitehtävät
-** "paikanpäällä tehtävät":https://github.com/HY-TKTL/OTM2015kesa/wiki/Viikon-5-laskareissa-tehtävä-tehtävä
+** "etukäteen tehtävät":https://github.com/HY-TKTL/OTM2015kesa/wiki/viikon-5-kotitehtävät
+** "paikanpäällä tehtävät":https://github.com/HY-TKTL/OTM2015kesa/wiki/Viikon-5-laskareissa-tehtävä-tehtävä
 
 h2. laskari 6 to 27.8.
 
 * tehtävät:
-** "etukäteen tehtävät":https://github.com/HY-TKTL/OTM2015kesa/wiki/Viikon-6-kotitehtävät
-** "paikanpäällä tehtävät":https://github.com/HY-TKTL/OTM2015kesa/wiki/Viikon-6-laskareissa-tehtävä-tehtävä
+** "etukäteen tehtävät":https://github.com/HY-TKTL/OTM2015kesa/wiki/Viikon-6-kotitehtävät
+** "paikanpäällä tehtävät":https://github.com/HY-TKTL/OTM2015kesa/wiki/Viikon-6-laskareissa-tehtävä-tehtävä
