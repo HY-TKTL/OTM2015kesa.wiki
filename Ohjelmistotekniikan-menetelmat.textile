@@ -1,21 +1,11 @@
-h2. Uusijoille
-
-*Kurssin seuraava iteraatio on jo käynnistynyt ja sen myötä mallivastaukset poistettu kurssisivulta. Mikäli haluat viimeiseen uusintatenttiin lukemista varten vilkaista vielä mallivastauksia, ota yhteyttä Leoon sähköpostitse.*
-
 h2. Tärkeät linkit
 
 * luentokalvot: "yleiset asiat":https://github.com/Vaakapallo/OTM2014k/blob/master/luennot/yleiset.pdf?raw=true "luento1":https://github.com/Vaakapallo/OTM2014k/blob/master/luennot/luento1.pdf?raw=true "luento2":https://github.com/Vaakapallo/OTM2014k/blob/master/luennot/luento2.pdf?raw=true "luento3":https://github.com/Vaakapallo/OTM2014k/blob/master/luennot/luento3.pdf?raw=true "luento4":https://github.com/Vaakapallo/OTM2014k/blob/master/luennot/luento4.pdf?raw=true "luento5":https://github.com/Vaakapallo/OTM2014k/blob/master/luennot/luento5.pdf?raw=true "luento6":https://github.com/Vaakapallo/OTM2014k/blob/master/luennot/luento6.pdf?raw=true
 * "luentomoniste":http://www.cs.helsinki.fi/u/mluukkai/otm2012/otm.pdf (ei kata koko kurssia)
-* "laskarit":https://github.com/Vaakapallo/OTM2014k/wiki/Laskarit
+* "laskarit":https://github.com/HY-TKTL/OTM2015kesa/wiki/Laskarit
 
 h2. Ajankohtaista
-* *Myös uusinnoissa saa olla mukana yksi käsinkirjoitettu A4-lunttilappu!*
-* "Alustavat tulokset":http://www.cs.helsinki.fi/u/ljleppan/otm2014kesa/tulokset.pdf
-* Ensimmäinen "tentti":https://github.com/Vaakapallo/OTM2014k/wiki/Tentti ja sen "mallivastaukset":https://github.com/Vaakapallo/OTM2014k/wiki/Tentin-mallivastaukset-ja-arvosteluperusteet
-* Ensimmäinen tenttimahdollisuus 1.9. Mukana saa olla yksi *käsinkirjoitettu* A4-lunttilappu
-* *Kertausluento 25.8. Salissa B123!*
-* Keskiviikon laskarit toisen kerroksen B221 salissa!
-* Maanantain 11.8. luento poikkeuksellisesti salissa B123
+* Tiistain 4.8. laskarien ryhmät poikkeuksellisesti MOLEMMAT klo 16-19
 * #otm @ IRCnet
 
 h2. Ohjaajat
@@ -57,7 +47,7 @@ Laskarit aloitetaan jo ensimmäisellä viikolla. Jokaisella viikolla on noin 3-6
 | ke 27.8. 13-16 | B221| Leo Leppänen |
 | ke 27.8. 16-19 | B221| Lassi Vapaakallio |
 
-tehtävät, niihin liittyvä lisämateriaali ja mallivastaukset "täällä":https://github.com/Vaakapallo/OTM2014k/wiki/Laskarit
+tehtävät, niihin liittyvä lisämateriaali ja mallivastaukset "täällä":https://github.com/HY-TKTL/OTM2015kesa/wiki/Laskarit
 
 h2. Arvosteluperusteet
 
@@ -80,8 +70,8 @@ Kurssikoe pidetään ma 1.9.2014 17.00 - 20:00. Vaihtoehtoiset tenttipäivät ov
 h2. Kirjallisuus ja materiaali
 
 * "Luentomoniste":http://www.cs.helsinki.fi/u/mluukkai/otm2012/otm.pdf (luvut 1-6)
-* Luentokalvot: "yleiset asiat":https://github.com/Vaakapallo/OTM2014k/blob/master/luennot/yleiset.pdf?raw=true "luento1":https://github.com/mluukkai/OTM2013/blob/master/luennot/luento1.pdf?raw=true "luento2":https://github.com/mluukkai/OTM2013/blob/master/luennot/luento2.pdf?raw=true "luento3":https://github.com/mluukkai/OTM2013/blob/master/luennot/luento3.pdf?raw=true "luento4":https://github.com/mluukkai/OTM2013/blob/master/luennot/luento4.pdf?raw=true "luento5":https://github.com/mluukkai/OTM2013/blob/master/luennot/luento5.pdf?raw=true "luento6":https://github.com/mluukkai/OTM2013/blob/master/luennot/luento6.pdf?raw=true
-* "Laskarit ja niihin liittyvä lisämateriaali":https://github.com/Vaakapallo/OTM2014k/wiki/Laskarit 
+* Luentokalvot: "yleiset asiat":https://github.com/HY-TKTL/OTM2015kesa/blob/master/luennot/yleiset.pdf?raw=true "luento1":https://github.com/mluukkai/OTM2013/blob/master/luennot/luento1.pdf?raw=true "luento2":https://github.com/mluukkai/OTM2013/blob/master/luennot/luento2.pdf?raw=true "luento3":https://github.com/mluukkai/OTM2013/blob/master/luennot/luento3.pdf?raw=true "luento4":https://github.com/mluukkai/OTM2013/blob/master/luennot/luento4.pdf?raw=true "luento5":https://github.com/mluukkai/OTM2013/blob/master/luennot/luento5.pdf?raw=true "luento6":https://github.com/mluukkai/OTM2013/blob/master/luennot/luento6.pdf?raw=true
+* "Laskarit ja niihin liittyvä lisämateriaali":https://github.com/HY-TKTL/OTM2015kesa/wiki/Laskarit 
 
 Huomaa, että osa kurssin asioista löytyy ainoastaan luentokalvoista, osa taas ainoastaan laskareiden lisämateriaalista.
 
