@@ -21,7 +21,7 @@ h2. laskari 3 ke 12.8.
 
 * tehtävät:
 ** "etukäteen tehtävät":https://github.com/HY-TKTL/OTM2015kesa/wiki/Viikon-3-kotitehtävät
-** "paikanpäällä tehtävät":https://github.com/HY-TKTL/OTM2015kesa/wiki/Viikon-3-laskareissa-tehtävät-tehtävät
+** "paikanpäällä tehtävät":https://github.com/HY-TKTL/OTM2015kesa/wiki/Viikon-3-laskareissa-tehtävä-tehtävä
 
 h2. laskari 4 ma 17.8.
 
