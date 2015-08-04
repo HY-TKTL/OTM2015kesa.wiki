@@ -28,12 +28,12 @@ Luennot pidetään maanantaina, keskiviikkona tai perjantaina klo 16-19 salissa 
 
 | pvm | aihe | monisteen sivut |
 |-----|------|-----------------|
-| 4.8.  |  Johdanto ohjelmistotuotantoon, Käyttötapausmalli, Yksikkötestaus, JUnit-testauskehys| 1-20|
-| 6.8.   |  	Luokka- ja oliokaavio (luokka, olio, yhteys, kooste, kompositio)|  	21-34 |
-| 11.8.  | 	Luokkamallin muodostaminen, Sekvenssi- ja kommunikaatiokaaviot | 36-42, 51-64 |
-| 15.8.  |  	Luokkakaavio jatkuu (yhteysluokat, yleistyshierarkiat), Oliosuunnittelun peraatteita | 34-36, 42-50, 63-72|
-| 20.8.   | 	Ohjelmiston arkkitehtuuri, pakkauskaavio, Oliosuunnittelu, Test driven development |	73-99 |
-| 25.8.  |Esimerkkejä, kertausta, hieman uutta asiaa oliosuunnittelusta  | |
+| 3.8.  |  Johdanto ohjelmistotuotantoon, Käyttötapausmalli, Yksikkötestaus, JUnit-testauskehys| 1-20|
+| 5.8.   |  	Luokka- ja oliokaavio (luokka, olio, yhteys, kooste, kompositio)|  	21-34 |
+| 10.8.  | 	Luokkamallin muodostaminen, Sekvenssi- ja kommunikaatiokaaviot | 36-42, 51-64 |
+| 13.8.  |  	Luokkakaavio jatkuu (yhteysluokat, yleistyshierarkiat), Oliosuunnittelun peraatteita | 34-36, 42-50, 63-72|
+| 18.8.   | 	Ohjelmiston arkkitehtuuri, pakkauskaavio, Oliosuunnittelu, Test driven development |	73-99 |
+| 24.8.  |Esimerkkejä, kertausta, hieman uutta asiaa oliosuunnittelusta  | |
 
 
 ## Laskarit
