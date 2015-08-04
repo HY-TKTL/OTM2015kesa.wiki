@@ -11,6 +11,9 @@ h2. laskari 1 ti 4.8.
 * "JUnit-ohje":https://github.com/HY-TKTL/OTM2015kesa/wiki/Ohje-JUnit:in-käyttöön
 * "Debuggeriohje":https://github.com/HY-TKTL/OTM2015kesa/wiki/Ohje-debuggerin-käyttöön
 
+* Mallivastaukset:
+** "Paikanpäällä tehtävät":https://github.com/HY-TKTL/OTM2015kesa/wiki/Viikon-1-paikanp%C3%A4%C3%A4ll%C3%A4-teht%C3%A4vien-teht%C3%A4vien-mallivastaukset
+
 h2. laskari 2 to 6.8.
 
 * tehtävät:
