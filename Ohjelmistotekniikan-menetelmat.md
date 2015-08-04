@@ -45,7 +45,7 @@ Laskarit aloitetaan jo ensimmäisellä viikolla. Jokaisella viikolla on noin 3-6
 | Pvm      | Aika          | Sali   | Ohjaaja            |
 |----------|---------------|--------|--------------------|
 | Ti 4.8.  | **15.15 - 17.45** | B221   | Lassi Vapaakallio  |
-| Ti 4.8.  | 16.15 - 18.45 | **DK107**  | Leo Leppänen       |
+| Ti 4.8.  | 16.15 - 18.45 | **BK107**  | Leo Leppänen       |
 | To 6.8.  | 13.15 - 15.45 | B221   | Lassi Vapaakallio  |
 | To 6.8.  | 16.15 - 18.45 | B221   | Leo Leppänen       |
 | Ke 12.8. | 13.15 - 15.45 | B221   | Lassi Vapaakallio  |
