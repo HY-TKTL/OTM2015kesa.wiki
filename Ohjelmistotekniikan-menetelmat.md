@@ -2,7 +2,7 @@
 
 ## Tärkeät linkit
 
-* Käytössä on Matti Luukkaisen syksyn 2013- kurssin materiaali. Viittaukset päivämääriin eivät pidä paikkaansa.
+* Käytössä on Matti Luukkaisen syksyn 2013- kurssin materiaali. Viittaukset päivämääriin luentokalvoissa eivät pidä paikkaansa.
 * Luentokalvot: [yleiset asiat](https://github.com/HY-TKTL/OTM2015kesa/blob/master/luennot/yleiset.pdf?raw=true) 
 [luento1](https://github.com/HY-TKTL/OTM2015kesa/blob/master/luennot/luento1.pdf?raw=true) 
 [luento2](https://github.com/HY-TKTL/OTM2015kesa/blob/master/luennot/luento2.pdf?raw=true) 
