@@ -24,7 +24,7 @@ Sähköpostit: etunimi.sukunimi@helsinki.fi
 
 ## Luennot
 
-Luennot pidetään maanantaina, keskiviikkona tai perjantaina klo 16-19 salissa CK123 tai B123.
+Luennot pidetään maanantaina, tiistaina, keskiviikkona tai torstaina klo 16-18 salissa D122.
 
 | pvm | aihe | monisteen sivut |
 |-----|------|-----------------|
