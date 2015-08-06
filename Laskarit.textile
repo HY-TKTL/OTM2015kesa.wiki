@@ -20,6 +20,10 @@ h2. laskari 2 to 6.8.
 ** "etukäteen tehtävät":https://github.com/HY-TKTL/OTM2015kesa/wiki/Viikon-2-kotitehtävät 
 ** "paikanpäällä tehtävät":https://github.com/HY-TKTL/OTM2015kesa/wiki/Viikon-2-laskareissa-tehtävä-tehtävä
 
+* mallivastaukset:
+** "etukäteen tehtävät":https://github.com/HY-TKTL/OTM2015kesa/wiki/Viikon-2-kotiteht%C3%A4vien-mallivastaukset
+** "paikanpäällä tehtävät":http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/biershop.pdf
+
 h2. laskari 3 ke 12.8.
 
 * tehtävät:
