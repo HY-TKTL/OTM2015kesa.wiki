@@ -31,7 +31,7 @@ h2. laskari 3 ke 12.8.
 ** "paikanpäällä tehtävät":https://github.com/HY-TKTL/OTM2015kesa/wiki/Viikon-3-laskareissa-tehtävä-tehtävä
 * mallivastaukset:
 ** "etukäteen tehtävät":http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/malli3.pdf
-** "paikanpäällä tehtävät":http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/biershop_luokka.pdf
+** "paikanpäällä tehtävät":http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/biershop-luokka.pdf
 
 h2. laskari 4 ma 17.8.
 
