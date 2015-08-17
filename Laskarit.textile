@@ -38,6 +38,8 @@ h2. laskari 4 ma 17.8.
 * tehtävät:
 ** "etukäteen tehtävät":https://github.com/HY-TKTL/OTM2015kesa/wiki/viikon-4-kotitehtävät
 ** "paikanpäällä tehtävät":https://github.com/HY-TKTL/OTM2015kesa/wiki/Viikon-4-laskareissa-tehtävä-tehtävä
+* mallivastaukset:
+** "etukäteen tehtävät":http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/malli4.pdf
 
 h2. laskari 5 to 20.8.
 
