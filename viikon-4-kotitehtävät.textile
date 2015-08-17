@@ -109,7 +109,7 @@ Takaisinmallinna tehtävän 2 koodi sekvenssikaaviona. Sekvenssikaavio piirretä
 
 h2. 5
 
-"Toisissa laskareissa":https://github.com/Vaakapallo/OTM2014k/wiki/viikon-2-kotitehtävät oli tehtävänä laatia käyttötapausmalli Ohjelmistotuotantoprojektin hallinnointia tukevaan järjestelmään.
+"Toisissa laskareissa":https://github.com/Vaakapallo/OTM2015kesa/wiki/viikon-2-kotitehtävät oli tehtävänä laatia käyttötapausmalli Ohjelmistotuotantoprojektin hallinnointia tukevaan järjestelmään.
 
 Tee järjestelmää vastaava määrittelyvaiheen luokkakaavio.
 
