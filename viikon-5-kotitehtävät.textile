@@ -5,7 +5,7 @@ Terraariossa on monia erilaisia eliöitä. Eliöt ovat joko kasveja tai liikkuvi
 
 h2.  2
 
- Ohjelmoinnin jatkokurssin viikon 2 "tehtävässä 118":https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohja/viikko8/#118tavaroita_ja_laatikoita toteutettiin luokat CDLevy, Kirja ja Laatikko. Viimeisen kohdan jälkeen kaikki näistä toteuttivat rajapinnan Talletettava. Ratkaisun ohjelmakoodi "täällä":https://github.com/mluukkai/OTM2013/wiki/Tavaroita-ja-laatikoita
+ Ohjelmoinnin jatkokurssin viikon 2 "tehtävässä 118":https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohja/viikko8/#118tavaroita_ja_laatikoita toteutettiin luokat CDLevy, Kirja ja Laatikko. Viimeisen kohdan jälkeen kaikki näistä toteuttivat rajapinnan Talletettava. Ratkaisun ohjelmakoodi "täällä":HY-TKTL/OTM2015kesa/wiki/Tavaroita-ja-laatikoita
 
 Oletetaan että luokkia käyttää seuraava main-metodi:
 
