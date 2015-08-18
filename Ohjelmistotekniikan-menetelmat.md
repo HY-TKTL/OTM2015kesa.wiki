@@ -13,7 +13,8 @@
 * [Laskarit](https://github.com/HY-TKTL/OTM2015kesa/wiki/Laskarit)
 
 ## Ajankohtaista
-* **Ensimmäiset laskarit poikkeukselliseen aikaan poikkeuksellisessa paikassa, tarkista paikka ja aika alla olevasta taulukosta!**
+* **Ilmoittautukaa tenttiin Avoimen sivujen kautta!**
+* Ensimmäiset laskarit poikkeukselliseen aikaan poikkeuksellisessa paikassa, tarkista paikka ja aika alla olevasta taulukosta!
 * #otm @ IRCnet
 
 ## Ohjaajat
