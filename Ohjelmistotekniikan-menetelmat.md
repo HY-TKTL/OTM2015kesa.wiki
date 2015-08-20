@@ -76,7 +76,7 @@ Etukäteen tehtävistä tehtävistä kertyy kurssipisteitä seuraavasti:
 
 Esimerkki: Malli Matikainen käy neljässä laskarissa, joista hän on tehnyt kolmeen viimeiseen kotitehtävät. Kotitehtävistä hän saa yhteensä 21p (58%), eli 2 pistettä koko kurssille. Tämän lisäksi hän saa 4 KOE pistettä paikanpäällä tehtävistä tehtävistä, eli laskareista yhteensä 6/12 pistettä. Matikainen käy kokeessa, saa siitä 21/24 pistettä ahkeran opiskelun tuloksena ja saa näin 27 pistettä koko kurssista.
 
-Kurssikoe pidetään ke 2.9.2015 17.00 - 20:00. Vaihtoehtoiset tenttipäivät ovat ma 5.10.15 klo 17-20 ja ke 4.11.15 klo 17-20. 
+Kurssikoe pidetään ke 2.9.2015 17.00 - 20:00. Vaihtoehtoiset tenttipäivät ovat pe 18.9. klo 16-19 ma 5.10.15 klo 17-20 ja ke 4.11.15 klo 17-20. 
 
 **Muista ilmoittautua** tenttiin viimeistään 10 vrk ennen tenttipäivää Avoimen yliopiston [Omat sivut-palvelussa](https://www.avoin.helsinki.fi/omat/). Katso tarkemmat tiedot ja ohjeet WebOodista.
 
