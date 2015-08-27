@@ -56,3 +56,6 @@ h2. laskari 6 to 27.8.
 * tehtävät:
 ** "etukäteen tehtävät":https://github.com/HY-TKTL/OTM2015kesa/wiki/Viikon-6-kotitehtävät
 ** "paikanpäällä tehtävät":https://github.com/HY-TKTL/OTM2015kesa/wiki/Viikon-6-laskareissa-tehtävä-tehtävä
+* mallivastaukset:
+** "etukäteen tehtävät":http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/malli6.pdf
+** "paikanpäällä tehtävät":http://www.cs.helsinki.fi/u/ljleppan/otm-mallit/monopoli-sekvenssi.png
